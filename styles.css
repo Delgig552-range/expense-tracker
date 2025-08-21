@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f9f9;
+  padding: 20px;
+  text-align: center;
+}
+
+h1, h2 {
+  color: #333;
+}
+
+form {
+  margin: 20px auto;
+  padding: 15px;
+  background: white;
+  border-radius: 10px;
+  width: 300px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+input, button {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+button {
+  background: #0073bb;
+  color: white;
+  cursor: pointer;
+  border: none;
+}
+
+button:hover {
+  background: #005fa3;
+}
+
+#response {
+  margin-top: 20px;
+  padding: 10px;
+  background: #eef;
+  border-radius: 5px;
+}
+
+#expenseList {
+  margin-top: 20px;
+}
+
+.expense-item {
+  background: #fff;
+  margin: 10px auto;
+  padding: 10px;
+  border-radius: 5px;
+  width: 400px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  text-align: left;
+}
+
+.expense-item button {
+  width: auto;
+  margin: 5px;
+  display: inline-block;
+}
